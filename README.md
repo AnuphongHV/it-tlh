@@ -4,6 +4,8 @@ An internal IT support knowledge base (Thai UI) for browsing and managing
 troubleshooting guides. Guides are PDF files organized by category; admins
 upload and manage them, everyone else can browse and download.
 
+**Live:** https://it-tlh.netlify.app (auto-deployed from `main`)
+
 ## Stack
 
 - **Frontend/SSR:** TanStack Start + React 19, Tailwind CSS v4, shadcn/ui
