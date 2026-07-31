@@ -1,0 +1,11 @@
+# Netlify build config for TanStack Start (Nitro netlify preset)
+# The build emits static assets to `dist/` and the SSR server function to
+# `.netlify/functions-internal/server/`, which Netlify auto-detects and wires up.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NITRO_PRESET = "netlify"
+  NODE_VERSION = "22"
